@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Clubes | AtletaMed</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .clubes-hero {
+            background-color: var(--cor-azul-sidebar);
+            color: white;
+            padding: 80px 60px;
+            text-align: center;
+        }
+        .clubes-hero h1 {
+            font-family: var(--fonte-titulos);
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        .clubes-hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        .vantagens-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 60px;
+        }
+        .vantagens-grid {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .vantagem-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            flex: 1;
+            min-width: 300px;
+            border-top: 5px solid var(--cor-btn-registar);
+        }
+        .vantagem-icone {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        .vantagem-titulo {
+            font-family: var(--fonte-titulos);
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--cor-texto-principal);
+        }
+        .vantagem-texto {
+            font-size: 15px;
+            color: var(--cor-texto-secundario);
+            line-height: 1.6;
+        }
+        .cta-section {
+            text-align: center;
+            margin: 80px 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar-container">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;">AtletaMed</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="sobre.html" data-i18n="nav_about">Sobre</a></li>
+                <li><a href="clubes.html" style="font-weight: bold; color: var(--cor-azul-claro-btn);" data-i18n="nav_clubs">Clubes</a></li>
+                <li><a href="investigacao.html" data-i18n="nav_research">Investigação</a></li>
+            </ul>
+            <div class="nav-buttons" style="display: flex; align-items: center; gap: 15px;">
+
+                <!-- Seletor de Idioma -->
+                <select id="language-select" style="margin-left: 15px; padding: 5px; border-radius: 5px; background-color: #1e293b; color: white; border: 1px solid #cbd5e1; cursor: pointer;">
+                <option value="pt">🇵🇹 PT</option>
+                <option value="en">🇬🇧 EN</option>
+                </select>
+
+                <a href="login.php" class="btn btn-entrar" data-i18n="btn_login">Entrar</a>
+                <a href="registar.php" class="btn btn-registar" data-i18n="btn_register">Registar</a>                
+            
+            </div>
+        </nav>
+    </header>
+
+    <section class="clubes-hero">
+        <h1 data-i18n="club_hero_title">Otimize o rendimento do seu plantel</h1>
+        <p data-i18n="club_hero_desc">
+            O AtletaMed centraliza o departamento médico e técnico do seu clube numa única plataforma. Reduza os dias de paragem por lesão e potencie a disponibilidade dos seus atletas.
+        </p>
+    </section>
+
+    <main class="vantagens-section">
+        <div class="vantagens-grid">
+            <div class="vantagem-card">
+                <div class="vantagem-icone">🛡️</div>
+                <h3 class="vantagem-titulo" data-i18n="vantagem_1_title">Prevenção Baseada em Dados</h3>
+                <p class="vantagem-texto" data-i18n="vantagem_1_text">
+                    Acompanhe a evolução da carga de treino e identifique picos de esforço antes que as lesões ocorram. Dados cruzados em tempo real protegem o seu maior ativo: os atletas.
+                </p>
+            </div>
+
+            <div class="vantagem-card" style="border-top-color: var(--cor-btn-entrar);">
+                <div class="vantagem-icone">🤝</div>
+                <h3 class="vantagem-titulo" data-i18n="vantagem_2_title">Sinergia Técnica e Médica</h3>
+                <p class="vantagem-texto" data-i18n="vantagem_2_text">
+                    Acabe com as falhas de comunicação. O treinador regista as cargas, o departamento médico insere os boletins clínicos. Todos trabalham no mesmo ecossistema com permissões adaptadas.
+                </p>
+            </div>
+
+            <div class="vantagem-card" style="border-top-color: var(--cor-azul-sidebar);">
+                <div class="vantagem-icone">📑</div>
+                <h3 class="vantagem-titulo" data-i18n="vantagem_3_title">Rigor Científico COI</h3>
+                <p class="vantagem-texto" data-i18n="vantagem_3_text">
+                    A nossa plataforma utiliza a nomenclatura e os métodos de registo oficiais recomendados pelo Comité Olímpico Internacional (2020), garantindo estatísticas credíveis e profissionais.
+                </p>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2 style="font-family: var(--fonte-titulos); font-size: 32px; margin-bottom: 20px;" data-i18n="cta_club_title">Pronto para modernizar o seu clube?</h2>
+            <a href="registar.php" class="btn btn-registar" style="font-size: 18px; padding: 15px 40px;" data-i18n="cta_club_btn">Registar o meu Clube</a>
+        </div>
+    </main>
+    <script src="tradutor.js"></script>
+</body>
+</html>

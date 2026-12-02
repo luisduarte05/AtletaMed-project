@@ -1,0 +1,181 @@
+<!doctype html>
+
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Investigação | AtletaMed</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      .investigacao-section {
+        max-width: 1000px;
+
+        margin: 60px auto;
+
+        padding: 0 60px;
+      }
+
+      .artigo-card {
+        background: white;
+
+        padding: 40px;
+
+        border-radius: 12px;
+
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+
+        margin-bottom: 40px;
+
+        border-left: 5px solid var(--cor-btn-registar);
+      }
+
+      .artigo-titulo {
+        font-family: var(--fonte-titulos);
+
+        font-size: 28px;
+
+        margin-bottom: 15px;
+
+        color: var(--cor-azul-sidebar);
+      }
+
+      .artigo-texto {
+        font-size: 16px;
+
+        color: var(--cor-texto-secundario);
+
+        line-height: 1.8;
+
+        margin-bottom: 20px;
+      }
+
+      .tag-coi {
+        display: inline-block;
+
+        background-color: var(--cor-cinza-fundo);
+
+        padding: 5px 15px;
+
+        border-radius: 20px;
+
+        font-size: 13px;
+
+        font-weight: bold;
+
+        color: var(--cor-texto-principal);
+
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+
+    <header class="navbar-container">
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html" style="text-decoration: none; color: inherit"
+            >AtletaMed</a
+          >
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="sobre.html" data-i18n="nav_sobre">Sobre</a></li>
+
+          <li><a href="clubes.html" data-i18n="nav_clubes">Clubes</a></li>
+
+          <li>
+            <a
+              href="investigacao.html"
+              style="font-weight: bold; color: var(--cor-azul-claro-btn)"
+              >Investigação</a
+            >
+          </li>
+        </ul>
+
+        <div class="nav-buttons" style="display: flex; align-items: center; gap: 15px;">
+
+                <!-- Seletor de Idioma -->
+                <select id="language-select" style="margin-left: 15px; padding: 5px; border-radius: 5px; background-color: #1e293b; color: white; border: 1px solid #cbd5e1; cursor: pointer;">
+                <option value="pt">🇵🇹 PT</option>
+                <option value="en">🇬🇧 EN</option>
+                </select>
+
+                <a href="login.php" class="btn btn-entrar" data-i18n="btn_login">Entrar</a>
+                <a href="registar.php" class="btn btn-registar" data-i18n="btn_register">Registar</a>                
+            
+            </div>
+      </nav>
+    </header>
+
+    <main class="investigacao-section">
+      <h1
+        style="
+          font-family: var(--fonte-titulos);
+          font-size: 42px;
+          margin-bottom: 20px;
+          text-align: center;
+        " data-i18n="inv_titulo"
+      >
+        Base Científica
+      </h1>
+
+      <p
+        style="
+          text-align: center;
+          font-size: 18px;
+          color: var(--cor-texto-secundario);
+          margin-bottom: 60px;
+        " data-i18n="inv_subtitulo"
+      >
+        A plataforma AtletaMed foi desenvolvida em estrita conformidade com as
+        diretrizes internacionais mais recentes da medicina desportiva.
+      </p>
+
+      <div class="artigo-card">
+        <span class="tag-coi" data-i18n="tag_coi_2020">Consenso COI 2020</span>
+
+        <h2 class="artigo-titulo" data-i18n="artigo1_titulo">
+          Methods for Recording and Reporting of Epidemiological Data on Injury
+          and Illness in Sports
+        </h2>
+
+        <p class="artigo-texto" data-i18n="artigo1_texto1">
+          Todo o modelo de dados do AtletaMed é baseado no "Consensus Statement"
+          do Comité Olímpico Internacional (2020). Este documento estabelece os
+          métodos padronizados para o registo e reporte de dados epidemiológicos
+          relativos a lesões e doenças no desporto.
+        </p>
+
+        <p class="artigo-texto" data-i18n="artigo1_texto2">
+          A nossa base de dados e os formulários de registo clínico (para lesões
+          e doenças) foram modelados para respeitar rigorosamente as categorias
+          de modo de surgimento, mecanismo de lesão, diagnósticos por região
+          corporal e sistema orgânico, garantindo que os dados recolhidos estão
+          prontos para análise científica e prevenção.
+        </p>
+      </div>
+
+      <div class="artigo-card" style="border-left-color: var(--cor-btn-entrar)">
+        <span class="tag-coi" data-i18n="tag_implementacao">Implementação Prática</span>
+
+        <h2 class="artigo-titulo" data-i18n="artigo2_titulo">Formulários de Registo Normalizados</h2>
+
+        <p class="artigo-texto" data-i18n="artigo2_texto1">
+          Para garantir a integridade dos dados na Fase II do projeto, o nosso
+          <em>Frontend</em> já incorpora os campos exatos requeridos pelos
+          <strong>Formulários de Registo de Lesão e Doença</strong> oficiais em
+          formato bilingue (PORT/ING). Desde a definição de "Tempo perdido de
+          prática desportiva" até à categorização de doenças por etiologia, o
+          AtletaMed digitaliza o padrão-ouro da monitorização médica.
+        </p>
+      </div>
+    </main>
+    <script src="tradutor.js"></script>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">AtletaMed | A Ciência ao Serviço da Saúde</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar-container">
+        <nav class="navbar">
+            <div class="logo">AtletaMed</div>
+            <ul class="nav-links">
+                <li><a href="sobre.html" data-i18n="nav_about">Sobre</a></li>
+                <li><a href="clubes.html" data-i18n="nav_clubs">Clubes</a></li>
+                <li><a href="investigacao.html" data-i18n="nav_research">Investigação</a></li>
+            </ul>
+            <div class="nav-buttons" style="display: flex; align-items: center; gap: 15px;">
+
+                <!-- Seletor de Idioma -->
+                <select id="language-select" style="margin-left: 15px; padding: 5px; border-radius: 5px; background-color: #1e293b; color: white; border: 1px solid #cbd5e1; cursor: pointer;">
+                <option value="pt">🇵🇹 PT</option>
+                <option value="en">🇬🇧 EN</option>
+                </select>
+
+                <a href="login.php" class="btn btn-entrar" data-i18n="btn_login">Entrar</a>
+                <a href="registar.php" class="btn btn-registar" data-i18n="btn_register">Registar</a>                
+            
+            </div>
+        </nav>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 data-i18n="hero_title">A Ciência ao<br>serviço da saúde<br>desportiva.</h1>
+                <p data-i18n="hero_subtitle">Monitorização epidemiológica de lesões <br>baseada no consenso do COI 2020.</p>
+                <a href="registar.php" class="btn btn-criar-conta" data-i18n="btn_create_account">Criar conta</a>
+            </div>
+            <div class="hero-image">
+                <img src="inicial.png" alt="Tecnologia na saúde desportiva" style="width: 100%; max-width: 500px; height: 550px; object-fit: cover; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            </div>
+        </div>
+    </main>
+
+    <section class="features-section">
+        <div class="feature-card">
+            <div class="icon">⏱️</div>
+            <p data-i18n="feat_load">Monitorização de carga</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">➕</div>
+            <p data-i18n="feat_clinical">Registo clínico</p>
+        </div>
+        <div class="feature-card">
+            <div class="icon">📊</div>
+            <p data-i18n="feat_stats">Estatísticas globais</p>
+        </div>
+    </section>
+
+    <!-- O Script que faz a tradução -->
+    <script src="tradutor.js"></script>
+</body>
+</html>
